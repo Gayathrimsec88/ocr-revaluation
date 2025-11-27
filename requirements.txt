@@ -1,0 +1,20 @@
+Flask>=2.3
+Flask-Login>=0.6
+Flask-SQLAlchemy>=3.1
+Werkzeug>=3.0
+Pillow>=10.0
+numpy>=1.26
+pypdfium2>=4.28
+
+# PaddleOCR stack pinned for Windows CPU stability
+# Using PaddleOCR 2.9.1 with PaddlePaddle 2.6.0 avoids oneDNN fused conv errors
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+
+# Production server
+gunicorn>=21.2
+
+# Notes:
+# - On Windows, if installing paddlepaddle via pip fails, follow official guide:
+#   https://www.paddlepaddle.org.cn/install/quick
+# - Ensure you are using a supported Python version for the chosen wheels.
